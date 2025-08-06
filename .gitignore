@@ -1,0 +1,39 @@
+# Environment variables
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+virtualenv/
+*.egg-info
+.installed.cfg
+*.orig
+*.log
+*.pot
+
+# Django
+db.sqlite3
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Static and media
+/staticfiles/
+/media/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Env files
+.env.local
+.env.dev

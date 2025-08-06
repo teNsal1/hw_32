@@ -1,0 +1,313 @@
+[
+    {
+        "model": "core.service",
+        "pk": 1,
+        "fields": {
+            "name": "Окантовка",
+            "description": "",
+            "price": "1000.00",
+            "duration": 60,
+            "is_popular": false,
+            "image": "",
+            "masters": [
+                1,
+                4,
+                5
+            ]
+        }
+    },
+    {
+        "model": "core.service",
+        "pk": 4,
+        "fields": {
+            "name": "Стрижка под \"Горшок\"",
+            "description": "Классическая стрижка под горшок",
+            "price": "500.00",
+            "duration": 30,
+            "is_popular": true,
+            "image": "",
+            "masters": [
+                1,
+                4,
+                5
+            ]
+        }
+    },
+    {
+        "model": "core.service",
+        "pk": 5,
+        "fields": {
+            "name": "Королевское бритье опасной бритвой",
+            "description": "Бритье с уходом за кожей",
+            "price": "800.00",
+            "duration": 45,
+            "is_popular": true,
+            "image": "",
+            "masters": [
+                1,
+                4,
+                5
+            ]
+        }
+    },
+    {
+        "model": "core.master",
+        "pk": 1,
+        "fields": {
+            "name": "Станислав 'Воск' Олегович",
+            "photo": "",
+            "phone": "+79617283747",
+            "address": "Ленина 27А",
+            "experience": 3,
+            "is_active": true
+        }
+    },
+    {
+        "model": "core.master",
+        "pk": 4,
+        "fields": {
+            "name": "Эльдар \"Бритва\" Рязанов",
+            "photo": "",
+            "phone": "+79123456789",
+            "address": "ул. Бритвенная, 1",
+            "experience": 5,
+            "is_active": true
+        }
+    },
+    {
+        "model": "core.master",
+        "pk": 5,
+        "fields": {
+            "name": "Зоя \"Ножницы\" Космодемьянская",
+            "photo": "",
+            "phone": "+79123456780",
+            "address": "ул. Стрижек, 5",
+            "experience": 7,
+            "is_active": true
+        }
+    },
+    {
+        "model": "core.review",
+        "pk": 22,
+        "fields": {
+            "text": "Спасибо мастеру Станиславу за профессионализм и талант.",
+            "client_name": "Христофор Доброхвалов",
+            "master": 1,
+            "photo": "",
+            "created_at": "2025-08-05T23:23:27.594Z",
+            "rating": 5,
+            "is_published": true,
+            "ai_checked_status": "ai_checked_false"
+        }
+    },
+    {
+        "model": "core.review",
+        "pk": 19,
+        "fields": {
+            "text": "Очень доволен стрижкой! Мастер Эльдар учёл все пожелания, сделал аккуратно и с душой. Рекомендую!",
+            "client_name": "Антон Добролюбов",
+            "master": 4,
+            "photo": "",
+            "created_at": "2025-08-05T14:59:03.577Z",
+            "rating": 5,
+            "is_published": true,
+            "ai_checked_status": "ai_checked_true"
+        }
+    },
+    {
+        "model": "core.review",
+        "pk": 18,
+        "fields": {
+            "text": "\"Этот барбершоп — полный отстой! Мастер-тупица испортил мне стрижку, выгляжу как клоун. Никогда больше сюда не приду, и вам не советую.\"",
+            "client_name": "Клавдия Скандальская",
+            "master": 1,
+            "photo": "",
+            "created_at": "2025-08-05T14:52:57.989Z",
+            "rating": 1,
+            "is_published": false,
+            "ai_checked_status": "ai_cancelled"
+        }
+    },
+    {
+        "model": "core.review",
+        "pk": 17,
+        "fields": {
+            "text": "Отличный барбершоп!",
+            "client_name": "Владимир Меньшов",
+            "master": 4,
+            "photo": "",
+            "created_at": "2025-08-05T12:31:26.146Z",
+            "rating": 5,
+            "is_published": true,
+            "ai_checked_status": "ai_checked_false"
+        }
+    },
+    {
+        "model": "core.review",
+        "pk": 8,
+        "fields": {
+            "text": "Отличный сервис!",
+            "client_name": "Том Харди",
+            "master": 5,
+            "photo": "",
+            "created_at": "2025-08-02T13:35:28.659Z",
+            "rating": 5,
+            "is_published": true,
+            "ai_checked_status": "ai_checked_false"
+        }
+    },
+    {
+        "model": "core.review",
+        "pk": 6,
+        "fields": {
+            "text": "Проходил мимо, решил заглянуть, всем советую :)",
+            "client_name": "Джейсон Стэйтем",
+            "master": 1,
+            "photo": "",
+            "created_at": "2025-08-02T13:35:28.652Z",
+            "rating": 5,
+            "is_published": true,
+            "ai_checked_status": "ai_checked_false"
+        }
+    },
+    {
+        "model": "core.review",
+        "pk": 5,
+        "fields": {
+            "text": "Все понравилось, но долго ждал",
+            "client_name": "Иван Иванов",
+            "master": 5,
+            "photo": "",
+            "created_at": "2025-08-01T20:31:10.684Z",
+            "rating": 4,
+            "is_published": true,
+            "ai_checked_status": "ai_checked_false"
+        }
+    },
+    {
+        "model": "core.review",
+        "pk": 4,
+        "fields": {
+            "text": "Отличный мастер!",
+            "client_name": "Петр Петров",
+            "master": 4,
+            "photo": "",
+            "created_at": "2025-08-01T20:31:09.651Z",
+            "rating": 5,
+            "is_published": true,
+            "ai_checked_status": "ai_checked_false"
+        }
+    },
+    {
+        "model": "core.review",
+        "pk": 1,
+        "fields": {
+            "text": "Станиславу респект! Лучший мастер!!!",
+            "client_name": "Райан Гослинг",
+            "master": 1,
+            "photo": "",
+            "created_at": "2025-08-01T17:03:00.176Z",
+            "rating": 5,
+            "is_published": true,
+            "ai_checked_status": "ai_checked_false"
+        }
+    },
+    {
+        "model": "core.order",
+        "pk": 33,
+        "fields": {
+            "client_name": "Юрий Волков",
+            "phone": "89671234253",
+            "comment": "Интересует техника фейд и уход за бородой.",
+            "status": "not_approved",
+            "date_created": "2025-08-05T23:28:05.272Z",
+            "date_updated": "2025-08-05T23:28:05.272Z",
+            "master": 5,
+            "appointment_date": "2025-08-10T07:00:00Z",
+            "services": [
+                5
+            ]
+        }
+    },
+    {
+        "model": "core.order",
+        "pk": 30,
+        "fields": {
+            "client_name": "Василий Вакуленко",
+            "phone": "89992223344",
+            "comment": "Запишите меня пожалуйста не позднее 21:00.",
+            "status": "not_approved",
+            "date_created": "2025-08-05T19:31:26.395Z",
+            "date_updated": "2025-08-05T19:31:26.395Z",
+            "master": 1,
+            "appointment_date": "2025-08-09T18:00:00Z",
+            "services": [
+                4
+            ]
+        }
+    },
+    {
+        "model": "core.order",
+        "pk": 22,
+        "fields": {
+            "client_name": "Юра Борисов",
+            "phone": "+79961211404",
+            "comment": "Нужна аккуратная стрижка и оформление бороды. Желательно к 18:00, после работы.",
+            "status": "not_approved",
+            "date_created": "2025-08-05T12:38:18.653Z",
+            "date_updated": "2025-08-05T12:38:18.653Z",
+            "master": 5,
+            "appointment_date": "2017-01-01T18:00:00Z",
+            "services": [
+                1
+            ]
+        }
+    },
+    {
+        "model": "core.order",
+        "pk": 3,
+        "fields": {
+            "client_name": "Иван Иванов",
+            "phone": "+79222222222",
+            "comment": "",
+            "status": "completed",
+            "date_created": "2025-08-01T20:25:27.620Z",
+            "date_updated": "2025-08-01T20:25:27.620Z",
+            "master": null,
+            "appointment_date": "2025-07-29T11:00:00Z",
+            "services": []
+        }
+    },
+    {
+        "model": "core.order",
+        "pk": 2,
+        "fields": {
+            "client_name": "Петр Петров",
+            "phone": "+79111111111",
+            "comment": "",
+            "status": "approved",
+            "date_created": "2025-08-01T20:25:27.573Z",
+            "date_updated": "2025-08-01T20:25:27.573Z",
+            "master": null,
+            "appointment_date": "2025-07-30T10:00:00Z",
+            "services": []
+        }
+    },
+    {
+        "model": "core.order",
+        "pk": 1,
+        "fields": {
+            "client_name": "Брэд Питт",
+            "phone": "+79873549382",
+            "comment": "",
+            "status": "in_progress",
+            "date_created": "2025-08-01T17:02:58.978Z",
+            "date_updated": "2025-08-02T13:44:15.945Z",
+            "master": 1,
+            "appointment_date": "2025-08-01T12:00:00Z",
+            "services": [
+                1
+            ]
+        }
+    }
+]
